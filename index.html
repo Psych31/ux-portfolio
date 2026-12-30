@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andres Lopez | UX writing and content design</title>
+<meta name="description" content="UX writing and content design in English and Mexican Spanish. Two self-initiated concepts with working prototypes, and the decisions behind the words.">
+<meta property="og:title" content="Andres Lopez | UX writing and content design"><meta property="og:description" content="I make complicated things clear, in English and Spanish."><meta property="og:type" content="website"><meta property="og:image" content="https://psych31.github.io/ux-portfolio/img/og.png">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css"></head><body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="wrap"><a class="name" href="#top">Andres Lopez</a><nav aria-label="Main"><a href="#work">Work</a><a href="#analytics">Analytics</a><a href="#robotics">Robotics</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main id="top">
+<section class="hero wrap">
+  <h1>I make complicated things clear.</h1>
+  <p>UX writing and content design in English and Spanish, from someone who spent years supporting the systems people get stuck in.</p>
+  <div class="edit">
+    <div class="tabs" role="tablist" aria-label="Writing examples"><button role="tab" id="t0" aria-controls="panel">App</button><button role="tab" id="t1" aria-controls="panel">Lesson</button><button role="tab" id="t2" aria-controls="panel">Post</button></div>
+    <div id="panel" role="tabpanel" tabindex="0"><div class="pair"><p class="before" id="before"></p><div><p class="after"><span id="after"></span></p><p class="note" id="note"></p></div></div></div>
+  </div>
+</section>
+<section class="case" id="work"><div class="wrap">
+  <h2>A writing tool that shows what it learned</h2>
+  <p class="tag">Palas. Self-initiated concept, not yet tested with users.</p>
+  <div class="cols">
+    <div><p>AI drafts are often fluent and forgettable. You fix the tone by hand, and next time you fix it again.</p><p>It's hard to describe your own voice. It's easier to say which of two drafts sounds more like you. Palas starts there: two versions, one difference, one pick.</p></div>
+    <div><p>Each pick becomes a finding you can see and remove. Until three picks agree, it's labelled “Still testing”, so the tool never sounds surer than it is.</p><p class="actions"><a class="btn" href="palas.html">Read the Palas case</a><a href="cases/social-generator/screens/index.html">Try the prototype</a></p></div>
+  </div>
+  <div class="shots">
+    <figure><img src="img/compare-en.png" width="390" height="844" alt="Screen asking Which one sounds like you, with two short drafts"><figcaption><b>Change one thing</b>The screen names the only difference, so a pick means something.</figcaption></figure>
+    <figure><img src="img/voice-en.png" width="390" height="844" alt="Screen titled Your voice so far, listing one rule and two findings still being tested"><figcaption><b>Admit what's a guess</b>“So far” and “Still testing” keep the tool honest.</figcaption></figure>
+    <figure><img src="img/warning-en.png" width="390" height="844" alt="Screen warning that a number in the post has no source yet"><figcaption><b>Warn without accusing</b>It says what's missing and offers two ways to fix it.</figcaption></figure>
+  </div>
+  <div class="spanish">
+    <img src="img/compare-es.png" width="390" height="844" loading="lazy" alt="The comparison screen in Mexican Spanish">
+    <div><h3>Spanish that was written, not converted</h3><p>The interface uses Mexican Spanish and “tú”. Where a direct translation sounds stiff, the sentence changes.</p>
+    <dl><dt>Pick A</dt><dd lang="es">Me quedo con A</dd><dt>It just does</dt><dd lang="es">Nada más, suena a mí</dd><dt>Gets to the point</dt><dd lang="es">Va al grano</dd></dl></div>
+  </div>
+</div></section>
+<section class="plain"><div class="wrap">
+  <h2>Practice for the message you didn't expect</h2>
+  <p class="tag">Counteroffer. Self-initiated concept, not yet tested with users.</p>
+  <div class="cols">
+    <div><p>A supplier needs another week. A client hasn't paid. A captain has locked himself in a tower. What do you say, and what do you say next?</p><p>This game is for people early in their careers in Mexico who negotiate in their second language. Play it in English, in Spanish, or with Spanish help and English messages.</p></div>
+    <div><p>Each reply plays out as a real chess opening: give up the pawn, push past, or trade. No reply is graded. XP rewards practising, and the side quests send you back to real conversations.</p><p class="actions"><a class="btn" href="counteroffer.html">Read the Counteroffer case</a><a href="cases/negotiation-app/screens/index.html">Play it</a></p></div>
+  </div>
+  <div class="shots">
+    <figure><img src="img/b-home-en.png" width="390" height="844" alt="Home screen with a coat of arms, rank, weekly goal and the current letter"><figcaption><b>Goals without guilt</b>Weekly, not daily. When you reach it, the app says that's enough.</figcaption></figure>
+    <figure><img src="img/b-move-en.png" width="390" height="844" alt="A marble chessboard with armoured medieval figures showing an even trade of pawns"><figcaption><b>Moves a player would recognise</b>The trade is the Exchange Variation of the French Defence.</figcaption></figure>
+    <figure><img src="img/b-quests-es.png" width="390" height="844" alt="Side quests in Spanish, each with a chess piece as its reward"><figcaption><b>Quests that leave the app</b>The biggest reward is for using a line in a real message.</figcaption></figure>
+  </div>
+</div></section>
+<section class="case" id="analytics"><div class="wrap">
+  <h2>Power BI and analytics</h2>
+  <p class="lead">Before I designed screens, I built dashboards. The question is similar: what does this person need to know, and what can I leave out?</p>
+  <div class="decisions">
+    <div><h3>At work</h3><ul class="list">
+      <li><b>Koch Industries</b>Power BI dashboards for data transformation, and one that enabled mass account updates. The largest covered 3,000 accounts at once.</li>
+      <li><b>PepsiCo</b>Reports of more than 4 million rows, dynamic dashboards, and inputs automated with Power Automate, Power BI and SharePoint.</li>
+      <li><b>CEMEX</b>Automated reports with SQL, Power BI and Excel, and KPIs with Tableau, Python and VBA.</li></ul>
+      <p class="tag">Described only. Company data stays with the company.</p></div>
+    <div><h3>Practice projects, 2022</h3><ul class="list">
+      <li><b>COVID-19</b>Cases by country, new cases over time and vaccinations, using World Health Organization data.</li>
+      <li><b>Mass shootings in the US</b>A state map and a timeline, with filters for state and year.</li>
+      <li><b>Human resources</b>Three linked pages on headcount, pay and performance, built with sample data.</li>
+      <li><b>Video game sales</b>A course exercise: sales by region, genre and platform.</li></ul></div>
+  </div>
+</div></section>
+<section class="plain" id="robotics"><div class="wrap">
+  <h2>Robotics</h2>
+  <p class="lead">In 2022 I took a three-level Arduino course. It covered circuits, sensors, motors and the code that connects them. These are course projects.</p>
+  <div class="decisions">
+    <div><h3>A fire alarm that asks twice</h3><p>The first version listened to one gas sensor. The second adds a flame sensor, and the alarm sounds only when both agree. A green light means all clear. A red light and a buzzer mean it isn't.</p>
+      <pre tabindex="0" aria-label="Arduino code from the fire alarm"><code>if (gas &gt; 350 &amp;&amp; fuego &lt; 400) {
+  digitalWrite(Ledrojo, HIGH);
+  digitalWrite(Ledverde, LOW);
+  digitalWrite(pinAlarma, HIGH);
+}</code></pre><p class="tag">Shortened from my code. In plain words: if there's gas and there's a flame, turn on the red light and sound the alarm.</p></div>
+    <div><h3>Lights controlled from an app</h3><p>One character turns each light on or off. Meanwhile, a light sensor sends a reading every half second, without making the lights wait.</p>
+      <h3 class="second">Smaller exercises</h3><p>Measuring distance with ultrasound, turning servo motors, and switching circuits with relays.</p></div>
+  </div>
+</div></section>
+<section class="plain" id="about" style="background:var(--wash)"><div class="wrap about">
+  <h2>From support queues to screens</h2>
+  <div><p>I've spent 6+ years in global companies, working on HR, finance and support systems. That has meant rolling out new tools, supporting the people who use them and explaining problems in plain words.</p>
+  <ul><li>Led mass survey deployment and tool adoption at CEMEX</li><li>Supported global clients at Blackline Systems</li><li>Claude Certified Architect – Foundations, November 2026</li></ul>
+  <p>Spanish is my first language and I work fully in English. I also speak advanced French and working Portuguese. My degree is in International Relations, and I have an MBA in IT Administration.</p></div>
+</div></section>
+<section class="plain contact" id="contact"><div class="wrap">
+  <h2>Questions about the work?</h2>
+  <p>Ask me about a decision, a word or a chess move. English and Spanish both work.</p>
+  <a class="btn" href="https://www.linkedin.com/in/andres-lopez-486b01161">Message me on LinkedIn</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Andres Lopez, Monterrey, Mexico</span></div></footer>
+<script>
+const examples = [
+  ["Authentication failure. Session token has expired. Error 401.", "You've been signed out to keep your account safe. Sign in again to pick up where you left off.", "Written for this portfolio. It says what happened, why, and what to do."],
+  ["Opportunity cost is the value of the best alternative forgone when a decision is made.", "You spent Saturday fixing the website. The real price was the client you didn't call.", "Written for this portfolio. The example comes first; the term can follow."],
+  ["We are thrilled to announce our innovative new scheduling solution!", "You can now book a class at 11 at night, without waiting for anyone to reply.", "Written for this portfolio, for an imaginary school. It starts with what the reader gains."]
+];
+const tabs = [...document.querySelectorAll("[role=tab]")], $ = id => document.getElementById(id);
+function pick(i, focus) {
+  tabs.forEach((b, n) => { b.setAttribute("aria-selected", n === i); b.tabIndex = n === i ? 0 : -1; });
+  $("panel").setAttribute("aria-labelledby", "t" + i);
+  [$("before").textContent, $("after").textContent, $("note").textContent] = examples[i];
+  if (focus) tabs[i].focus();
+}
+tabs.forEach((b, i) => { b.onclick = () => pick(i); b.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (d) pick((i + d + 3) % 3, true); }; });
+pick(0);
+</script></body></html>

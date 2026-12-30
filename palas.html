@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palas case study | Andres Lopez</title>
+<meta name="description" content="A concept for a writing tool that shows what it has learned about your voice. Content design decisions, error states, and copy in English and Mexican Spanish.">
+<meta property="og:title" content="Palas: a writing tool that shows what it learned"><meta property="og:description" content="A self-initiated content design concept by Andres Lopez."><meta property="og:type" content="article"><meta property="og:image" content="https://psych31.github.io/ux-portfolio/img/og.png">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="styles.css"></head><body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="wrap"><a class="name" href="index.html">Andres Lopez</a><nav aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav></header>
+<main id="top">
+<section class="wrap casehead">
+  <h1>A writing tool that shows what it learned</h1>
+  <p class="tag">Palas. Self-initiated concept, not yet tested with users.</p>
+  <dl class="facts"><dt>My role</dt><dd>Concept, content design and copy in English and Spanish</dd><dt>Built with</dt><dd>Claude Code, under my direction</dd><dt>What exists</dt><dd>A clickable prototype with sample content, and a working version I use for my own posts</dd></dl>
+  <p><a class="btn" href="cases/social-generator/screens/index.html">Try the prototype</a></p>
+</section>
+<section class="case"><div class="wrap">
+  <div class="cols"><h2>The problem</h2><div><p>AI drafts are often fluent and forgettable. You fix the tone by hand, and next time you fix it again. The tool may be learning from you, but it doesn't show you what.</p><p>Palas is for people who post under their own name, and for small businesses with no writer. It rests on one assumption I still have to test: that people will spend ten seconds explaining a choice if they can see what it changed.</p></div></div>
+  <div class="shots">
+    <figure><img src="img/idea-en.png" width="390" height="844" alt="Screen asking What do you want to say, with a text field"><figcaption><b>1. Say what you mean</b>It asks for a message, not a prompt.</figcaption></figure>
+    <figure><img src="img/compare-en.png" width="390" height="844" alt="Screen asking Which one sounds like you, with two short drafts"><figcaption><b>2. Pick a draft</b>Two versions, one difference.</figcaption></figure>
+    <figure><img src="img/voice-en.png" width="390" height="844" alt="Screen titled Your voice so far, listing one rule and two findings still being tested"><figcaption><b>3. See what changed</b>Each finding shows its evidence, and can be forgotten.</figcaption></figure>
+  </div>
+</div></section>
+<section class="plain"><div class="wrap">
+  <h2>Decisions</h2>
+  <div class="decisions">
+    <div><h3>Ask for a choice, not a description</h3><p>It's hard to describe your own voice. It's easier to say which of two drafts sounds more like you. The screen names the only thing that changed, so a pick means something. “Neither sounds like me” is a real answer, because a forced pick would teach the tool the wrong thing.</p></div>
+    <div><h3>Say “still testing”</h3><p>One pick isn't a rule. A label beside each finding shows how many picks support it, and the title says “Your voice so far”. “Your voice profile” would sound like a verdict.</p></div>
+    <div><h3>Let the picture carry the metaphor</h3><p>Palas is named after Athena, goddess of wisdom and weaving. Each finding is a band on a loom, and it reaches further across as more picks support it. The words stay plain: no button says “weave”.</p></div>
+    <div><h3>Lose the owl</h3><p>An early version had a cartoon owl. It was too playful for a tool that asks for trust, so Athena replaced it: calm, in profile, with helmet and spear.</p></div>
+  </div>
+</div></section>
+<section class="case"><div class="wrap">
+  <h2>When things go wrong</h2>
+  <p class="lead">Anyone can write the screen where everything works. These took more thought.</p>
+  <div class="shots">
+    <figure><img src="img/warning-en.png" width="390" height="844" loading="lazy" alt="Screen warning that a number in the post has no source yet"><figcaption><b>An unsupported number</b>“Yet” leaves room to fix it.</figcaption></figure>
+    <figure><img src="img/error-en.png" width="390" height="844" loading="lazy" alt="Error screen saying the drafts could not be written and the idea is saved"><figcaption><b>A lost connection</b>What you typed is safe, and it says so.</figcaption></figure>
+    <figure><img src="img/success-en.png" width="390" height="844" loading="lazy" alt="Final post screen with a message that it was copied and nothing has been posted"><figcaption><b>A copied post</b>It answers the worry: nothing has been posted.</figcaption></figure>
+  </div>
+  <div class="tablewrap" tabindex="0" role="region" aria-label="Wording choices"><table><thead><tr><th scope="col">Not this</th><th scope="col">This</th><th scope="col">Because</th></tr></thead><tbody>
+    <tr><td>Enter prompt</td><td>What do you want to say?</td><td>A prompt makes people think about the tool.</td></tr>
+    <tr><td>Be more specific</td><td>What should someone think or do after reading this?</td><td>One question they can answer beats an instruction.</td></tr>
+    <tr><td>Invalid claim</td><td>This number has no source yet</td><td>The first one accuses.</td></tr>
+    <tr><td>Publish</td><td>Copy post</td><td>The tool never posts, so the button can't suggest it does.</td></tr>
+  </tbody></table></div>
+</div></section>
+<section class="plain"><div class="wrap">
+  <div class="spanish" style="margin-top:0">
+    <img src="img/compare-es.png" width="390" height="844" loading="lazy" alt="The comparison screen in Mexican Spanish">
+    <div><h2>Spanish that was written, not converted</h2><p>The interface uses Mexican Spanish and “tú”. Where a direct translation sounds stiff, the sentence changes.</p>
+    <dl><dt>Pick A</dt><dd lang="es">Me quedo con A</dd><dt>It just does</dt><dd lang="es">Nada más, suena a mí</dd><dt>Gets to the point</dt><dd lang="es">Va al grano</dd><dt>“Marketing” could go many ways</dt><dd lang="es">“Marketing” da para mucho</dd></dl></div>
+  </div>
+</div></section>
+<section class="case"><div class="wrap"><div class="cols" style="margin:0">
+  <h2>What I know, and what I don't</h2>
+  <div><p>I use the same method on my own posts. My preference feedback doesn't retrain the model. It builds a written voice guide that the tool reads before each draft.</p><p>So far I've rated six pairs, and none of its guesses has reached three matching picks. The guide still says “hypothesis” beside every one, which is how it should work.</p><p>Next, three to five people will try the prototype. I want to know whether they notice what differs between the drafts, whether they give a reason or skip, and whether “still testing” means anything to them.</p></div>
+</div></div></section>
+<nav class="wrap next" aria-label="Next case"><p>Next case</p><a href="counteroffer.html">Practice for the message you didn't expect</a></nav>
+</main>
+<footer><div class="wrap"><a href="index.html">Back to the home page</a><a href="https://www.linkedin.com/in/andres-lopez-486b01161">LinkedIn</a></div></footer>
+</body></html>
